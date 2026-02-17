@@ -1,0 +1,16 @@
+venv/
+env/
+.env
+
+# Archivos de datos 
+data/*.csv
+data/*.xlsx
+*.csv
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+
+# Configuración de editores
+.vscode/
+.idea/

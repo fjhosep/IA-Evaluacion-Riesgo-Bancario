@@ -1,0 +1,17 @@
+Versiones de librerías para el Dashboard de Análisis de Riesgo
+
+Generado para asegurar la compatibilidad del entorno de ejecución
+
+Framework principal de la aplicación web
+
+streamlit==1.31.0
+
+Procesamiento de datos y álgebra lineal
+
+pandas==2.2.0
+numpy==1.26.3
+
+Visualización de datos interactiva
+
+plotly==5.18.0
+
